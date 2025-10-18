@@ -15,13 +15,13 @@
 
 Hi there! My name is **Mohamed Shosha**, and I’m a **23-year-old Back-End Developer** with a passion for building scalable, efficient, and user-centric applications. I specialize in **Java**, **Spring Boot**, and **database management** to deliver clean and impactful solutions.
 
-- 🎓**Al-Azhar University**  
-Bachelor’s, Computer Science Engineering (CSE)  
+- 🎓 **Al-Azhar University**  
+Bachelor’s in Computer Science and Engineering (CSE)  
 Oct 2021 - Jun 2025  
-Grade: Excellent  
-Activities and societies: Consistently ranked among the top three students in the Computer Science Engineering (CSE) program.  
-- Participated in various academic and extracurricular activities related to CSE.  
-Currently in the final year of the Bachelor’s program in Computer Science Engineering (CSE) at the Faculty of Engineering, Al-Azhar University, with an "Excellent" grade throughout my studies. Ranked consistently among the top three students and involved in extracurricular activities to enhance my knowledge and skills in Computer Science Engineering.
+**Graduated with Excellent with Honors** 🏅  
+Activities and societies: Consistently ranked among the top three students throughout the program, actively participated in various academic and extracurricular activities related to computer science.  
+Graduated with a Bachelor’s degree in Computer Science and Engineering (CSE) from the Faculty of Engineering, Al-Azhar University, with **Excellent with Honors**. Recognized for outstanding academic performance, leadership, and a continuous passion for innovation and software development.
+
 
 - 🔭 **Currently Working On**:  
 I am a skilled and motivated Back-End development engineer with exceptional problem-solving abilities. I specialize in the field of Backend development using the Java language and the Spring Boot Framework.  
