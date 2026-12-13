@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="200" viewBox="0 0 1000 200" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif">
+  
+  <defs>
+    <linearGradient id="bg-work" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#000000"/>
+      <stop offset="1" stop-color="#1a1a1d"/>
+    </linearGradient>
+    <radialGradient id="spot-work">
+      <stop offset="0" stop-color="#52525b" stop-opacity="0.85"/>
+      <stop offset="0.6" stop-color="#27272a" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots-work" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#ffffff" opacity="0.07"/>
+    </pattern>
+  </defs>
+  <clipPath id="clip-work"><rect width="1000" height="200" rx="18"/></clipPath>
+  <g clip-path="url(#clip-work)">
+    <rect width="1000" height="200" fill="url(#bg-work)"/>
+    <rect width="1000" height="200" fill="url(#dots-work)"/>
+    
+    <circle cx="105" cy="120" r="120" fill="url(#spot-work)"/>
+    <g transform="translate(18 26) scale(0.64)">
+  <g id="char-work">
+    <animateTransform attributeName="transform" type="translate" additive="sum"
+      values="0 0;0 -3;0 0" dur="3.2s" repeatCount="indefinite"/>
+    <!-- body -->
+    <rect x="96" y="148" width="28" height="40" rx="6" fill="#cfc9c3"/>
+    <path d="M28 320 C28 232 60 194 110 190 C160 194 192 232 192 320 Z" fill="#1c1c1f" stroke="#3f3f46" stroke-width="1.5"/>
+    <path d="M76 186 C84 170 136 170 144 186 L136 206 C122 196 98 196 84 206 Z" fill="#0a0a0a"/>
+    <path d="M101 202 L99 236" stroke="#a1a1aa" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M119 202 L121 236" stroke="#a1a1aa" stroke-width="2.2" stroke-linecap="round"/>
+    <circle cx="99" cy="238" r="2.6" fill="#d4d4d8"/>
+    <circle cx="121" cy="238" r="2.6" fill="#d4d4d8"/>
+    <!-- head -->
+    <ellipse cx="71" cy="116" rx="7" ry="11" fill="#cfc9c3"/>
+    <ellipse cx="149" cy="116" rx="7" ry="11" fill="#cfc9c3"/>
+    <ellipse cx="110" cy="112" rx="40" ry="48" fill="#ece8e4"/>
+    <!-- hair: short fade with volume on top -->
+    <path d="M69 112 C60 80 66 58 84 50 C92 40 112 33 132 38 C150 42 160 62 156 84 C155 94 153 103 151 112
+             C149 97 145 88 139 82 C127 74 93 73 81 82 C75 88 71 98 69 112 Z" fill="#0a0a0a"/>
+    <path d="M86 52 C98 40 124 34 142 44" fill="none" stroke="#3f3f46" stroke-width="2" stroke-linecap="round"/>
+    <!-- beard -->
+    <path d="M70 110 C70 152 88 174 110 176 C132 174 150 152 150 110
+             C148 126 142 135 134 139 C124 133 96 133 86 139 C78 135 72 126 70 110 Z" fill="#0a0a0a"/>
+    <path d="M91 141 Q110 131 129 141 Q110 138 91 141 Z" fill="#0a0a0a"/>
+    <path d="M99 147 Q110 156 121 147 Q110 151 99 147 Z" fill="#fafaf9"/>
+    <!-- face -->
+    <path d="M83 96 Q94 89 105 94" fill="none" stroke="#0a0a0a" stroke-width="5" stroke-linecap="round"/>
+    <path d="M115 94 Q126 89 137 96" fill="none" stroke="#0a0a0a" stroke-width="5" stroke-linecap="round"/>
+    <ellipse cx="94" cy="108" rx="4.5" ry="5" fill="#0a0a0a"><animate attributeName="ry" values="5;5;0.4;5;5" keyTimes="0;0.92;0.95;0.98;1" dur="4.5s" repeatCount="indefinite"/></ellipse>
+    <ellipse cx="126" cy="108" rx="4.5" ry="5" fill="#0a0a0a"><animate attributeName="ry" values="5;5;0.4;5;5" keyTimes="0;0.92;0.95;0.98;1" dur="4.5s" repeatCount="indefinite"/></ellipse>
+    <path d="M110 112 Q105 125 112 127" fill="none" stroke="#cfc9c3" stroke-width="2.5" stroke-linecap="round"/>
+    
+    <g>
+      <animateTransform attributeName="transform" type="translate"
+        values="0 0;7 -1;0 0" dur="1.4s" repeatCount="indefinite"/>
+      <path d="M168 214 Q210 206 242 196" fill="none" stroke="#52525b" stroke-width="27" stroke-linecap="round"/>
+      <path d="M168 214 Q210 206 242 196" fill="none" stroke="#232327" stroke-width="24" stroke-linecap="round"/>
+      <rect x="244" y="183" width="24" height="22" rx="9" fill="#ece8e4"/>
+      <rect x="258" y="183" width="30" height="8" rx="4" fill="#ece8e4"/>
+      <rect x="250" y="179" width="12" height="7" rx="3.5" fill="#cfc9c3"/>
+    </g>
+  </g></g>
+
+    <g fill="#fafafa">
+      <circle cx="226" cy="146" r="3"><animate attributeName="opacity" values="0.15;1;0.15" dur="1.4s" begin="0s" repeatCount="indefinite"/></circle>
+      <circle cx="240" cy="146" r="3"><animate attributeName="opacity" values="0.15;1;0.15" dur="1.4s" begin="0.2s" repeatCount="indefinite"/></circle>
+      <circle cx="254" cy="146" r="3"><animate attributeName="opacity" values="0.15;1;0.15" dur="1.4s" begin="0.4s" repeatCount="indefinite"/></circle>
+    </g>
+
+    <g ><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.250;1" dur="0.80s" fill="freeze"/>
+      <text x="290" y="72" font-size="13" letter-spacing="4" fill="#a1a1aa">02  ·  SELECTED WORK</text>
+    </g>
+    <g ><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.429;1" dur="1.05s" fill="freeze"/>
+      <animateTransform attributeName="transform" type="translate" values="-14 0;-14 0;0 0" keyTimes="0;0.43;1" dur="1.05s" fill="freeze"/>
+      <text x="288" y="120" font-size="38" font-weight="800" fill="#ffffff" letter-spacing="-0.5">Five platforms, built end to end.</text>
+    </g>
+    <g ><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.571;1" dur="1.40s" fill="freeze"/>
+      <text x="290" y="158" font-size="17" fill="#a1a1aa">Cybersecurity, university SaaS, desktop software, edtech and recruitment.</text>
+    </g>
+    
+  </g>
+  <rect x="0.75" y="0.75" width="998.5" height="198.5" rx="17.5" fill="none" stroke="#27272a" stroke-width="1.5"/>
+</svg>

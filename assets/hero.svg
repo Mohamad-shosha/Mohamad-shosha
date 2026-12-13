@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="340" viewBox="0 0 1000 340" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif">
+  
+  <defs>
+    <linearGradient id="bg-hero" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#000000"/>
+      <stop offset="1" stop-color="#1a1a1d"/>
+    </linearGradient>
+    <radialGradient id="spot-hero">
+      <stop offset="0" stop-color="#52525b" stop-opacity="0.85"/>
+      <stop offset="0.6" stop-color="#27272a" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots-hero" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#ffffff" opacity="0.07"/>
+    </pattern>
+  </defs>
+  <clipPath id="clip-hero"><rect width="1000" height="340" rx="18"/></clipPath>
+  <g clip-path="url(#clip-hero)">
+    <rect width="1000" height="340" fill="url(#bg-hero)"/>
+    <rect width="1000" height="340" fill="url(#dots-hero)"/>
+    
+    <circle cx="840" cy="190" r="170" fill="url(#spot-hero)">
+      <animate attributeName="r" values="160;175;160" dur="5s" repeatCount="indefinite"/>
+    </circle>
+    <g transform="translate(730 40)">
+  <g id="char-hero">
+    <animateTransform attributeName="transform" type="translate" additive="sum"
+      values="0 0;0 -3;0 0" dur="3.2s" repeatCount="indefinite"/>
+    <!-- body -->
+    <rect x="96" y="148" width="28" height="40" rx="6" fill="#cfc9c3"/>
+    <path d="M28 320 C28 232 60 194 110 190 C160 194 192 232 192 320 Z" fill="#1c1c1f" stroke="#3f3f46" stroke-width="1.5"/>
+    <path d="M76 186 C84 170 136 170 144 186 L136 206 C122 196 98 196 84 206 Z" fill="#0a0a0a"/>
+    <path d="M101 202 L99 236" stroke="#a1a1aa" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M119 202 L121 236" stroke="#a1a1aa" stroke-width="2.2" stroke-linecap="round"/>
+    <circle cx="99" cy="238" r="2.6" fill="#d4d4d8"/>
+    <circle cx="121" cy="238" r="2.6" fill="#d4d4d8"/>
+    <!-- head -->
+    <ellipse cx="71" cy="116" rx="7" ry="11" fill="#cfc9c3"/>
+    <ellipse cx="149" cy="116" rx="7" ry="11" fill="#cfc9c3"/>
+    <ellipse cx="110" cy="112" rx="40" ry="48" fill="#ece8e4"/>
+    <!-- hair: short fade with volume on top -->
+    <path d="M69 112 C60 80 66 58 84 50 C92 40 112 33 132 38 C150 42 160 62 156 84 C155 94 153 103 151 112
+             C149 97 145 88 139 82 C127 74 93 73 81 82 C75 88 71 98 69 112 Z" fill="#0a0a0a"/>
+    <path d="M86 52 C98 40 124 34 142 44" fill="none" stroke="#3f3f46" stroke-width="2" stroke-linecap="round"/>
+    <!-- beard -->
+    <path d="M70 110 C70 152 88 174 110 176 C132 174 150 152 150 110
+             C148 126 142 135 134 139 C124 133 96 133 86 139 C78 135 72 126 70 110 Z" fill="#0a0a0a"/>
+    <path d="M91 141 Q110 131 129 141 Q110 138 91 141 Z" fill="#0a0a0a"/>
+    <path d="M99 147 Q110 156 121 147 Q110 151 99 147 Z" fill="#fafaf9"/>
+    <!-- face -->
+    <path d="M83 96 Q94 89 105 94" fill="none" stroke="#0a0a0a" stroke-width="5" stroke-linecap="round"/>
+    <path d="M115 94 Q126 89 137 96" fill="none" stroke="#0a0a0a" stroke-width="5" stroke-linecap="round"/>
+    <ellipse cx="94" cy="108" rx="4.5" ry="5" fill="#0a0a0a"><animate attributeName="ry" values="5;5;0.4;5;5" keyTimes="0;0.92;0.95;0.98;1" dur="4.5s" repeatCount="indefinite"/></ellipse>
+    <ellipse cx="126" cy="108" rx="4.5" ry="5" fill="#0a0a0a"><animate attributeName="ry" values="5;5;0.4;5;5" keyTimes="0;0.92;0.95;0.98;1" dur="4.5s" repeatCount="indefinite"/></ellipse>
+    <path d="M110 112 Q105 125 112 127" fill="none" stroke="#cfc9c3" stroke-width="2.5" stroke-linecap="round"/>
+    
+    <g>
+      <animateTransform attributeName="transform" type="rotate"
+        values="-6 170 210;16 170 210;-6 170 210;16 170 210;-6 170 210;-6 170 210"
+        keyTimes="0;0.15;0.3;0.45;0.6;1" dur="3s" repeatCount="indefinite"/>
+      <path d="M170 210 Q205 190 212 136" fill="none" stroke="#52525b" stroke-width="29" stroke-linecap="round"/>
+      <path d="M170 210 Q205 190 212 136" fill="none" stroke="#232327" stroke-width="26" stroke-linecap="round"/>
+      <ellipse cx="213" cy="116" rx="14" ry="16" fill="#ece8e4"/>
+      <rect x="203" y="92" width="6" height="18" rx="3" fill="#ece8e4"/>
+      <rect x="210" y="89" width="6" height="20" rx="3" fill="#ece8e4"/>
+      <rect x="217" y="91" width="6" height="19" rx="3" fill="#ece8e4"/>
+      <rect x="223" y="96" width="5.5" height="16" rx="2.75" fill="#ece8e4"/>
+      <ellipse cx="199" cy="120" rx="5" ry="8" fill="#ece8e4" transform="rotate(-30 199 120)"/>
+    </g>
+  </g></g>
+
+    <!-- speech bubble -->
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0" dur="3.2s" repeatCount="indefinite"/>
+      <rect x="560" y="40" width="214" height="46" rx="23" fill="#fafafa"/>
+      <path d="M744 82 L772 102 L726 84 Z" fill="#fafafa"/>
+      <text x="667" y="69" text-anchor="middle" font-size="16" font-weight="600" fill="#0a0a0a" opacity="1">Hi, I'm Mohamed!<animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.230;0.250;1" dur="10.4s" repeatCount="indefinite"/></text><text x="667" y="69" text-anchor="middle" font-size="16" font-weight="600" fill="#0a0a0a" opacity="0">Welcome to my GitHub.<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.250;0.270;0.480;0.500;1" dur="10.4s" repeatCount="indefinite"/></text><text x="667" y="69" text-anchor="middle" font-size="16" font-weight="600" fill="#0a0a0a" opacity="0">Let me show you around.<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.500;0.520;0.730;0.750;1" dur="10.4s" repeatCount="indefinite"/></text><text x="667" y="69" text-anchor="middle" font-size="16" font-weight="600" fill="#0a0a0a" opacity="0">Scroll down ↓<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.750;0.770;0.980;1.000;1" dur="10.4s" repeatCount="indefinite"/></text>
+    </g>
+
+    <text x="62" y="98" font-size="14" letter-spacing="5" fill="#a1a1aa" >HELLO, I'M<animate attributeName="opacity" values="0;0;1" keyTimes="0;0.143;1" dur="0.70s" fill="freeze"/></text>
+    <rect x="62" y="110" width="46" height="3" rx="1.5" fill="#fafafa">
+      <animate attributeName="width" values="0;0;46" keyTimes="0;0.33;1" dur="0.9s" fill="freeze"/>
+    </rect>
+    <clipPath id="nameclip"><rect x="56" y="120" width="520" height="80">
+      <animate attributeName="width" values="0;0;520" keyTimes="0;0.2;1" dur="1.4s" fill="freeze"
+        calcMode="spline" keySplines="0 0 1 1;0.22 1 0.36 1"/></rect></clipPath>
+    <text x="58" y="178" font-size="58" font-weight="800" fill="#ffffff" letter-spacing="-1" clip-path="url(#nameclip)">Mohamed Shosha</text>
+    <text x="62" y="220" font-size="20" fill="#d4d4d8" >Software Engineer  ·  Back-End  ·  Teaching Assistant<animate attributeName="opacity" values="0;0;1" keyTimes="0;0.625;1" dur="1.60s" fill="freeze"/></text>
+    <g ><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.700;1" dur="2.00s" fill="freeze"/><rect x="60" y="246" width="71" height="30" rx="15" fill="#18181b" stroke="#3f3f46"/><text x="95.6" y="266" text-anchor="middle" font-size="13" fill="#e4e4e7">Java 21</text></g><g ><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.717;1" dur="2.12s" fill="freeze"/><rect x="141.2" y="246" width="102" height="30" rx="15" fill="#18181b" stroke="#3f3f46"/><text x="192.0" y="266" text-anchor="middle" font-size="13" fill="#e4e4e7">Spring Boot</text></g><g ><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.732;1" dur="2.24s" fill="freeze"/><rect x="252.79999999999998" y="246" width="71" height="30" rx="15" fill="#18181b" stroke="#3f3f46"/><text x="288.4" y="266" text-anchor="middle" font-size="13" fill="#e4e4e7">Laravel</text></g><g ><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.746;1" dur="2.36s" fill="freeze"/><rect x="334.0" y="246" width="56" height="30" rx="15" fill="#18181b" stroke="#3f3f46"/><text x="362.0" y="266" text-anchor="middle" font-size="13" fill="#e4e4e7">React</text></g><g ><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.758;1" dur="2.48s" fill="freeze"/><rect x="400.0" y="246" width="64" height="30" rx="15" fill="#18181b" stroke="#3f3f46"/><text x="431.8" y="266" text-anchor="middle" font-size="13" fill="#e4e4e7">Docker</text></g><g ><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.769;1" dur="2.60s" fill="freeze"/><rect x="473.6" y="246" width="94" height="30" rx="15" fill="#18181b" stroke="#3f3f46"/><text x="520.6" y="266" text-anchor="middle" font-size="13" fill="#e4e4e7">PostgreSQL</text></g>
+    <text x="62" y="316" font-size="12" letter-spacing="3" fill="#71717a" >CAIRO, EGYPT  ·  OPEN TO OPPORTUNITIES<animate attributeName="opacity" values="0;0;1" keyTimes="0;0.786;1" dur="2.80s" fill="freeze"/></text>
+    
+  </g>
+  <rect x="0.75" y="0.75" width="998.5" height="338.5" rx="17.5" fill="none" stroke="#27272a" stroke-width="1.5"/>
+</svg>
