@@ -24,14 +24,9 @@ Today my work spans **real-time logistics**, **enterprise cybersecurity**, **uni
 
 I graduated from **Al-Azhar University** in Computer Science & Engineering with **Excellent with Honors**, ranked among the top three students every year.
 
-<table align="center">
-  <tr>
-    <td align="center" width="200"><h2>6</h2>platforms built<br/>end to end</td>
-    <td align="center" width="200"><h2>5</h2>business domains<br/>shipped</td>
-    <td align="center" width="200"><h2>3</h2>production runtimes<br/>JVM · PHP · Node</td>
-    <td align="center" width="200"><h2>Top 3</h2>of my class<br/>every year</td>
-  </tr>
-</table>
+<p align="center">
+  <img src="assets/metrics.svg" width="100%" alt="6 platforms · 250+ commits in the last year · 80+ pull requests · Top 3 of my class every year" />
+</p>
 
 <br/>
 
@@ -84,7 +79,11 @@ I graduated from **Al-Azhar University** in Computer Science & Engineering with 
 
 **BARQ** is an on-demand delivery **mobile application**. Customers order food, groceries, parcels, rides and home services from the app, couriers deliver through their own driver app, and stores receive and prepare orders from their own panel, all synced live.
 
-> **My role:** I own everything behind the apps: the **database**, the **integration with the mobile applications**, the **Admin Dashboard** and the **Store Panels** that every merchant uses.
+> **My role:** I led the **entire web side** of BARQ (the Admin Dashboard, the Store Panels and the website), designed and own the **database**, built the **APIs and real-time layer**, and **developed the mobile apps together with my team**.
+
+<p align="center">
+  <img src="assets/barq-flow.svg" width="100%" alt="BARQ live order flow: mobile app connected through the database and APIs to the admin dashboard, store panel and website" />
+</p>
 
 <table>
   <tr>
@@ -95,12 +94,12 @@ I graduated from **Al-Azhar University** in Computer Science & Engineering with 
   <tr>
     <td>🗄️ <b>Database</b></td>
     <td>The single source of truth for the whole platform.</td>
-    <td>Designed and maintain the full data model: users, stores, products, orders, couriers, wallets, payouts, permissions and audit logs.</td>
+    <td>Designed and own the full data model: users, stores, products, orders, couriers, wallets, payouts, permissions and audit logs.</td>
   </tr>
   <tr>
     <td>📱 <b>Mobile Apps</b><br/><sub>Customer · Courier</sub></td>
     <td>Customers place and track orders; couriers accept trips and share live location.</td>
-    <td>Connected both apps to the platform: APIs, live order status, real-time GPS tracking and push-driven updates.</td>
+    <td>Developed the customer and courier apps <b>with my team</b>, and built the APIs and real-time layer behind them: live order status, GPS tracking and instant updates.</td>
   </tr>
   <tr>
     <td>🛡️ <b>Admin Dashboard</b><br/><sub>admin.barqstack.com</sub></td>
@@ -228,28 +227,9 @@ I graduated from **Al-Azhar University** in Computer Science & Engineering with 
 
 ## 🛠️ Tech Stack
 
-<table align="center">
-  <tr>
-    <td align="right" width="140"><b>Back-End</b></td>
-    <td><img src="https://skillicons.dev/icons?i=java,spring,hibernate,maven,php,laravel,nodejs,express,python" /></td>
-  </tr>
-  <tr>
-    <td align="right"><b>Front-End</b></td>
-    <td><img src="https://skillicons.dev/icons?i=ts,js,react,angular,vite,tailwind,electron,html,css" /></td>
-  </tr>
-  <tr>
-    <td align="right"><b>Databases</b></td>
-    <td><img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,firebase,redis,kafka" /></td>
-  </tr>
-  <tr>
-    <td align="right"><b>DevOps &amp; Cloud</b></td>
-    <td><img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,nginx,linux,githubactions,git" /></td>
-  </tr>
-  <tr>
-    <td align="right"><b>Tools</b></td>
-    <td><img src="https://skillicons.dev/icons?i=idea,vscode,postman,github,figma" /></td>
-  </tr>
-</table>
+<p align="center">
+  <img src="assets/stack.svg" width="100%" alt="Java, Spring, Hibernate, Maven, PHP, Laravel, Node.js, Express, Python, PostgreSQL, MySQL, SQLite, Firebase, Redis, Kafka, TypeScript, JavaScript, React, Angular, Vite, Tailwind, Electron, HTML, CSS, Docker, Kubernetes, AWS, Nginx, Linux, GitHub Actions, Git, IntelliJ, VS Code, Postman, Figma" />
+</p>
 
 <br/>
 
