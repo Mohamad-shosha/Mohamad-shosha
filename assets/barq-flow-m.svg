@@ -1,0 +1,170 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="600" height="1280" viewBox="0 0 600 1280" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bg-barqm" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1117"/><stop offset="1" stop-color="#161b22"/>
+    </linearGradient>
+    <linearGradient id="grad-barqm" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#79c0ff"/><stop offset="0.55" stop-color="#bc8cff"/><stop offset="1" stop-color="#ff7b72"/>
+    </linearGradient>
+    <pattern id="dots-barqm" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#ffffff" opacity="0.06"/>
+    </pattern>
+    <clipPath id="clip-barqm"><rect width="600" height="1280" rx="18"/></clipPath>
+    <radialGradient id="glow-barqm">
+      <stop offset="0" stop-color="#1f6feb" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#0d1117" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <g clip-path="url(#clip-barqm)">
+    <rect width="600" height="1280" fill="url(#bg-barqm)"/>
+    <rect width="600" height="1280" fill="url(#dots-barqm)"/>
+    
+    <circle cx="300" cy="753" r="300" fill="url(#glow-barqm)"/>
+
+    <!-- caption -->
+    <text x="300.0" y="50" text-anchor="middle" font-size="17" font-weight="700" letter-spacing="3" fill="#8b949e">
+      <tspan fill="#f85149">●</tspan> LIVE ORDER FLOW
+      <animate attributeName="opacity" values="1;0.6;1" dur="2s" repeatCount="indefinite"/>
+    </text>
+
+    
+    <path id="p-up" d="M286 610.4 V674.2" fill="none" stroke="#30363d" stroke-width="2"/>
+    <path d="M286 610.4 V674.2" fill="none" stroke="#58a6ff" stroke-width="2" stroke-dasharray="6 10" opacity="0.8">
+      <animate attributeName="stroke-dashoffset" values="0;-32" dur="1s" repeatCount="indefinite"/>
+    </path>
+    <circle r="5" fill="#58a6ff">
+      <animateMotion dur="1.6s" begin="-0s" repeatCount="indefinite" keyPoints="0;1" keyTimes="0;1" calcMode="linear"><mpath xlink:href="#p-up"/></animateMotion>
+    </circle>
+    <circle r="11" fill="#58a6ff" opacity="0.25">
+      <animateMotion dur="1.6s" begin="-0s" repeatCount="indefinite" keyPoints="0;1" keyTimes="0;1" calcMode="linear"><mpath xlink:href="#p-up"/></animateMotion>
+    </circle>
+    <path id="p-down" d="M314 610.4 V674.2" fill="none" stroke="#30363d" stroke-width="2"/>
+    <path d="M314 610.4 V674.2" fill="none" stroke="#3fb950" stroke-width="2" stroke-dasharray="6 10" opacity="0.8">
+      <animate attributeName="stroke-dashoffset" values="0;32" dur="1s" repeatCount="indefinite"/>
+    </path>
+    <circle r="5" fill="#3fb950">
+      <animateMotion dur="1.6s" begin="-0.8s" repeatCount="indefinite" keyPoints="1;0" keyTimes="0;1" calcMode="linear"><mpath xlink:href="#p-down"/></animateMotion>
+    </circle>
+    <circle r="11" fill="#3fb950" opacity="0.25">
+      <animateMotion dur="1.6s" begin="-0.8s" repeatCount="indefinite" keyPoints="1;0" keyTimes="0;1" calcMode="linear"><mpath xlink:href="#p-down"/></animateMotion>
+    </circle>
+    <path id="n-admin" d="M300 831.8 C300 889.8 36 859.8 36 919.8 V960.0 Q36 974.0 50 974.0 H66" fill="none" stroke="#30363d" stroke-width="2"/>
+    <path d="M300 831.8 C300 889.8 36 859.8 36 919.8 V960.0 Q36 974.0 50 974.0 H66" fill="none" stroke="#58a6ff" stroke-width="2" stroke-dasharray="6 10" opacity="0.8">
+      <animate attributeName="stroke-dashoffset" values="0;-32" dur="1s" repeatCount="indefinite"/>
+    </path>
+    <circle r="5" fill="#58a6ff">
+      <animateMotion dur="2.4s" begin="-0.0s" repeatCount="indefinite" keyPoints="0;1" keyTimes="0;1" calcMode="linear"><mpath xlink:href="#n-admin"/></animateMotion>
+    </circle>
+    <circle r="11" fill="#58a6ff" opacity="0.25">
+      <animateMotion dur="2.4s" begin="-0.0s" repeatCount="indefinite" keyPoints="0;1" keyTimes="0;1" calcMode="linear"><mpath xlink:href="#n-admin"/></animateMotion>
+    </circle>
+    <path id="n-store" d="M300 831.8 C300 889.8 36 859.8 36 919.8 V1072.0 Q36 1086.0 50 1086.0 H66" fill="none" stroke="#30363d" stroke-width="2"/>
+    <path d="M300 831.8 C300 889.8 36 859.8 36 919.8 V1072.0 Q36 1086.0 50 1086.0 H66" fill="none" stroke="#f0883e" stroke-width="2" stroke-dasharray="6 10" opacity="0.8">
+      <animate attributeName="stroke-dashoffset" values="0;-32" dur="1s" repeatCount="indefinite"/>
+    </path>
+    <circle r="5" fill="#f0883e">
+      <animateMotion dur="2.4s" begin="-0.6s" repeatCount="indefinite" keyPoints="0;1" keyTimes="0;1" calcMode="linear"><mpath xlink:href="#n-store"/></animateMotion>
+    </circle>
+    <circle r="11" fill="#f0883e" opacity="0.25">
+      <animateMotion dur="2.4s" begin="-0.6s" repeatCount="indefinite" keyPoints="0;1" keyTimes="0;1" calcMode="linear"><mpath xlink:href="#n-store"/></animateMotion>
+    </circle>
+    <path id="n-web" d="M300 831.8 C300 889.8 36 859.8 36 919.8 V1184.0 Q36 1198.0 50 1198.0 H66" fill="none" stroke="#30363d" stroke-width="2"/>
+    <path d="M300 831.8 C300 889.8 36 859.8 36 919.8 V1184.0 Q36 1198.0 50 1198.0 H66" fill="none" stroke="#bc8cff" stroke-width="2" stroke-dasharray="6 10" opacity="0.8">
+      <animate attributeName="stroke-dashoffset" values="0;-32" dur="1s" repeatCount="indefinite"/>
+    </path>
+    <circle r="5" fill="#bc8cff">
+      <animateMotion dur="2.4s" begin="-1.2s" repeatCount="indefinite" keyPoints="0;1" keyTimes="0;1" calcMode="linear"><mpath xlink:href="#n-web"/></animateMotion>
+    </circle>
+    <circle r="11" fill="#bc8cff" opacity="0.25">
+      <animateMotion dur="2.4s" begin="-1.2s" repeatCount="indefinite" keyPoints="0;1" keyTimes="0;1" calcMode="linear"><mpath xlink:href="#n-web"/></animateMotion>
+    </circle>
+
+    <!-- phone -->
+    <rect x="171.0" y="90" width="257.59999999999997" height="30" rx="15.0" fill="#58a6ff" fill-opacity="0.15" stroke="#58a6ff" stroke-opacity="0.7"/><text x="299.79999999999995" y="110.0" text-anchor="middle" font-size="14" font-weight="700" letter-spacing="1.2" fill="#58a6ff">CO-BUILT WITH MY TEAM</text>
+    <g transform="translate(300.0 136) scale(1.2) translate(-300.0 -136)">
+    <rect x="200" y="136" width="200" height="392" rx="32" fill="#0d1117" stroke="#3d444d" stroke-width="2"/>
+    <rect x="212" y="150" width="176" height="364" rx="22" fill="#161b22"/>
+    <rect x="270.0" y="156" width="60" height="8" rx="4" fill="#30363d"/>
+    <text x="226" y="186" font-size="17" font-weight="800" fill="#f85149">⚡ BARQ</text>
+    <circle cx="364" cy="180" r="10" fill="#30363d"/><circle cx="364" cy="177" r="3.5" fill="#8b949e"/><path d="M357 186 Q364 180 371 186" fill="#8b949e"/>
+
+    <rect x="222" y="196" width="156" height="150" rx="12" fill="#0d1117"/>
+    <path d="M222 246 H378 M222 296 H378 M274 196 V346 M326 196 V346" stroke="#21262d" stroke-width="6"/>
+    <path id="route" d="M240 324 C262 286 292 316 308 276 S350 232 358 220" fill="none" stroke="#58a6ff" stroke-width="3" stroke-dasharray="5 6" stroke-linecap="round"/>
+    <circle cx="240" cy="324" r="7" fill="#f0883e"/>
+    <circle cx="358" cy="220" r="7" fill="#3fb950"/>
+    <circle cx="358" cy="220" r="7" fill="none" stroke="#3fb950" stroke-width="2">
+      <animate attributeName="r" values="7;16" dur="1.6s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="1;0" dur="1.6s" repeatCount="indefinite"/>
+    </circle>
+    <g>
+      <animateMotion dur="4.0s" begin="0s" repeatCount="indefinite" calcMode="linear"><mpath xlink:href="#route"/></animateMotion>
+      <circle r="12" fill="#f85149" opacity="0.25"/>
+      <circle r="7" fill="#f85149" stroke="#ffffff" stroke-width="2"/>
+    </g>
+
+    <rect x="222" y="354" width="156" height="64" rx="12" fill="#21262d"/>
+    <g opacity="1"><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.240;0.250;1" dur="8.0s" repeatCount="indefinite"/><circle cx="238" cy="372" r="5" fill="#58a6ff"/><text x="250" y="377" font-size="13" font-weight="700" fill="#e6edf3">Order placed</text></g><g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.250;0.260;0.490;0.500;1" dur="8.0s" repeatCount="indefinite"/><circle cx="238" cy="372" r="5" fill="#f0883e"/><text x="250" y="377" font-size="13" font-weight="700" fill="#e6edf3">Store is preparing</text></g><g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.500;0.510;0.740;0.750;1" dur="8.0s" repeatCount="indefinite"/><circle cx="238" cy="372" r="5" fill="#bc8cff"/><text x="250" y="377" font-size="13" font-weight="700" fill="#e6edf3">Courier on the way</text></g><g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.750;0.760;0.990;1.000;1" dur="8.0s" repeatCount="indefinite"/><circle cx="238" cy="372" r="5" fill="#3fb950"/><text x="250" y="377" font-size="13" font-weight="700" fill="#e6edf3">Delivered ✓</text></g>
+    <rect x="236" y="396" width="128" height="6" rx="3" fill="#30363d"/>
+    <rect x="236" y="396" width="128" height="6" rx="3" fill="url(#grad-barqm)">
+      <animate attributeName="width" values="0;128;128" keyTimes="0;0.92;1" dur="8.0s" repeatCount="indefinite"/>
+    </rect>
+
+    <g>
+      <circle cx="236" cy="442" r="10" fill="#30363d"/>
+      <rect x="254" y="434" width="90" height="7" rx="3.5" fill="#30363d"/>
+      <rect x="254" y="446" width="60" height="6" rx="3" fill="#21262d"/>
+      <animate attributeName="opacity" values="1;0.5;1" dur="1.8s" repeatCount="indefinite"/>
+    </g>
+    <rect x="222" y="470" width="156" height="32" rx="16" fill="#f85149"/>
+    <text x="300.0" y="491" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">Track order</text>
+    </g>
+
+    <!-- hub -->
+    <g transform="translate(300 753) scale(1.2) translate(-300 -753)">
+    <circle cx="300" cy="753" r="62" fill="none" stroke="#3fb950" stroke-width="2">
+      <animate attributeName="r" values="62;96" dur="2.6s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.6;0" dur="2.6s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="300" cy="753" r="64" fill="#161b22" stroke="url(#grad-barqm)" stroke-width="2.5"/>
+    <g fill="none" stroke="#3fb950" stroke-width="2.4">
+      <ellipse cx="300" cy="727" rx="18" ry="6"/>
+      <path d="M282 727 V751 A18 6 0 0 0 318 751 V727"/>
+      <path d="M282 739 A18 6 0 0 0 318 739"/>
+    </g>
+    <text x="300" y="775" text-anchor="middle" font-size="14" font-weight="700" fill="#e6edf3">Database</text>
+    <text x="300" y="792" text-anchor="middle" font-size="12" fill="#8b949e">&amp; APIs</text>
+    </g>
+    <rect x="394.8" y="738" width="148.39999999999998" height="30" rx="15.0" fill="#3fb950" fill-opacity="0.15" stroke="#3fb950" stroke-opacity="0.7"/><text x="469.0" y="758.0" text-anchor="middle" font-size="14" font-weight="700" letter-spacing="1.2" fill="#3fb950">BUILT BY ME</text>
+    <text x="272" y="646.3000000000001" text-anchor="end" font-size="15" font-weight="600" letter-spacing="1" fill="#58a6ff">REST APIs</text>
+    <text x="328" y="646.3000000000001" font-size="15" font-weight="600" letter-spacing="1" fill="#3fb950">REAL-TIME</text>
+
+    
+    <g>
+      <rect x="70" y="926" width="500" height="96" rx="16" fill="#161b22" stroke="#58a6ff" stroke-opacity="0.55" stroke-width="1.5"/>
+      <rect x="70" y="926" width="500" height="96" rx="16" fill="#58a6ff" opacity="0.05"/>
+      <g transform="translate(96 956) scale(1.45) translate(-96 -956)"><rect x="96" y="956" width="6" height="22" rx="2" fill="#58a6ff" transform="translate(0 0)"><animate attributeName="height" values="8;14;8" dur="1.6s" repeatCount="indefinite"/><animate attributeName="y" values="970;964;970" dur="1.6s" repeatCount="indefinite"/></rect><rect x="105" y="956" width="6" height="22" rx="2" fill="#58a6ff" transform="translate(0 0)"><animate attributeName="height" values="16;6;16" dur="1.9s" repeatCount="indefinite"/><animate attributeName="y" values="962;972;962" dur="1.9s" repeatCount="indefinite"/></rect><rect x="114" y="956" width="6" height="22" rx="2" fill="#58a6ff" transform="translate(0 0)"><animate attributeName="height" values="11;11;11" dur="2.2s" repeatCount="indefinite"/><animate attributeName="y" values="967;967;967" dur="2.2s" repeatCount="indefinite"/></rect><rect x="123" y="956" width="6" height="22" rx="2" fill="#58a6ff" transform="translate(0 0)"><animate attributeName="height" values="19;3;19" dur="2.5s" repeatCount="indefinite"/><animate attributeName="y" values="959;975;959" dur="2.5s" repeatCount="indefinite"/></rect></g>
+      <text x="162" y="970" font-size="24" font-weight="700" fill="#e6edf3">Admin Dashboard</text>
+      <text x="162" y="1000" font-size="17" fill="#8b949e">admin.barqstack.com</text>
+      <rect x="410" y="911" width="148.39999999999998" height="30" rx="15.0" fill="#3fb950" fill-opacity="0.15" stroke="#3fb950" stroke-opacity="0.7"/><text x="484.2" y="931.0" text-anchor="middle" font-size="14" font-weight="700" letter-spacing="1.2" fill="#3fb950">BUILT BY ME</text>
+    </g>
+    <g>
+      <rect x="70" y="1038" width="500" height="96" rx="16" fill="#161b22" stroke="#f0883e" stroke-opacity="0.55" stroke-width="1.5"/>
+      <rect x="70" y="1038" width="500" height="96" rx="16" fill="#f0883e" opacity="0.05"/>
+      <g transform="translate(96 1068) scale(1.45) translate(-96 -1068)"><path d="M96 1076 L128 1076 L124 1092 L100 1092 Z" fill="none" stroke="#f0883e" stroke-width="2.4" stroke-linejoin="round"/><path d="M105 1076 Q112 1064 119 1076" fill="none" stroke="#f0883e" stroke-width="2.4"/></g>
+      <text x="162" y="1082" font-size="24" font-weight="700" fill="#e6edf3">Store Panel</text>
+      <text x="162" y="1112" font-size="17" fill="#8b949e">store.barqstack.com</text>
+      <rect x="410" y="1023" width="148.39999999999998" height="30" rx="15.0" fill="#3fb950" fill-opacity="0.15" stroke="#3fb950" stroke-opacity="0.7"/><text x="484.2" y="1043.0" text-anchor="middle" font-size="14" font-weight="700" letter-spacing="1.2" fill="#3fb950">BUILT BY ME</text>
+    </g>
+    <g>
+      <rect x="70" y="1150" width="500" height="96" rx="16" fill="#161b22" stroke="#bc8cff" stroke-opacity="0.55" stroke-width="1.5"/>
+      <rect x="70" y="1150" width="500" height="96" rx="16" fill="#bc8cff" opacity="0.05"/>
+      <g transform="translate(96 1180) scale(1.45) translate(-96 -1180)"><circle cx="112" cy="1192" r="12" fill="none" stroke="#bc8cff" stroke-width="2.2"/><ellipse cx="112" cy="1192" rx="5" ry="12" fill="none" stroke="#bc8cff" stroke-width="1.8"/><path d="M100 1192 H124" stroke="#bc8cff" stroke-width="1.8"/><animateTransform attributeName="transform" type="rotate" values="0 112 1192;360 112 1192" dur="12s" repeatCount="indefinite"/></g>
+      <text x="162" y="1194" font-size="24" font-weight="700" fill="#e6edf3">Website</text>
+      <text x="162" y="1224" font-size="17" fill="#8b949e">barqstack.com</text>
+      <rect x="410" y="1135" width="148.39999999999998" height="30" rx="15.0" fill="#3fb950" fill-opacity="0.15" stroke="#3fb950" stroke-opacity="0.7"/><text x="484.2" y="1155.0" text-anchor="middle" font-size="14" font-weight="700" letter-spacing="1.2" fill="#3fb950">BUILT BY ME</text>
+    </g>
+    
+  </g>
+  <rect x="0.75" y="0.75" width="598.5" height="1278.5" rx="17.5" fill="none" stroke="#30363d" stroke-width="1.5"/>
+</svg>

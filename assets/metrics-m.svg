@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="388" viewBox="0 0 600 388" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif">
+    <g transform="translate(0.0 0.0) scale(1.25)">
+      <rect x="0.75" y="0.75" width="233.5" height="148.5" rx="14" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+      <rect x="0" y="0" width="235" height="150" rx="14" fill="#58a6ff" opacity="0.06"/>
+      <clipPath id="tcmetricsm0"><rect width="235" height="150" rx="14"/></clipPath>
+      <g clip-path="url(#tcmetricsm0)">
+        <rect x="0" y="0" width="235" height="4" fill="#58a6ff"/>
+        <rect x="-80" y="0" width="60" height="150" fill="#ffffff" opacity="0.06" transform="skewX(-20)">
+          <animate attributeName="x" values="-120;315;315" keyTimes="0;0.35;1" dur="4s" begin="0.60s" repeatCount="indefinite"/>
+        </rect>
+      </g>
+      <circle cx="26" cy="34" r="5" fill="#58a6ff">
+        <animate attributeName="opacity" values="1;0.35;1" dur="2s" begin="0.0s" repeatCount="indefinite"/>
+      </circle>
+      <text x="40" y="39" font-size="12" font-weight="700" letter-spacing="2" fill="#58a6ff">PLATFORMS</text>
+      <text x="22" y="96" font-size="46" font-weight="800" fill="#e6edf3" text-anchor="start" visibility="hidden">0<set attributeName="visibility" to="visible" begin="0.20s" end="0.39s"/></text><text x="22" y="96" font-size="46" font-weight="800" fill="#e6edf3" text-anchor="start" visibility="hidden">1<set attributeName="visibility" to="visible" begin="0.39s" end="0.57s"/></text><text x="22" y="96" font-size="46" font-weight="800" fill="#e6edf3" text-anchor="start" visibility="hidden">2<set attributeName="visibility" to="visible" begin="0.57s" end="0.76s"/></text><text x="22" y="96" font-size="46" font-weight="800" fill="#e6edf3" text-anchor="start" visibility="hidden">3<set attributeName="visibility" to="visible" begin="0.76s" end="0.94s"/></text><text x="22" y="96" font-size="46" font-weight="800" fill="#e6edf3" text-anchor="start" visibility="hidden">4<set attributeName="visibility" to="visible" begin="0.94s" end="1.13s"/></text><text x="22" y="96" font-size="46" font-weight="800" fill="#e6edf3" text-anchor="start" visibility="hidden">5<set attributeName="visibility" to="visible" begin="1.13s" end="1.31s"/></text><text x="22" y="96" font-size="46" font-weight="800" fill="#e6edf3" text-anchor="start" visibility="visible">6<set attributeName="visibility" to="hidden" begin="0s" end="1.31s"/></text>
+      <text x="22" y="128" font-size="14" fill="#8b949e">built end to end</text>
+    </g>
+    <g transform="translate(306.25 0.0) scale(1.25)">
+      <rect x="0.75" y="0.75" width="233.5" height="148.5" rx="14" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+      <rect x="0" y="0" width="235" height="150" rx="14" fill="#bc8cff" opacity="0.06"/>
+      <clipPath id="tcmetricsm1"><rect width="235" height="150" rx="14"/></clipPath>
+      <g clip-path="url(#tcmetricsm1)">
+        <rect x="0" y="0" width="235" height="4" fill="#bc8cff"/>
+        <rect x="-80" y="0" width="60" height="150" fill="#ffffff" opacity="0.06" transform="skewX(-20)">
+          <animate attributeName="x" values="-120;315;315" keyTimes="0;0.35;1" dur="4s" begin="0.85s" repeatCount="indefinite"/>
+        </rect>
+      </g>
+      <circle cx="26" cy="34" r="5" fill="#bc8cff">
+        <animate attributeName="opacity" values="1;0.35;1" dur="2s" begin="0.4s" repeatCount="indefinite"/>
+      </circle>
+      <text x="40" y="39" font-size="12" font-weight="700" letter-spacing="2" fill="#bc8cff">COMMITS</text>
+      <text x="22" y="96" font-size="46" font-weight="800" fill="#e6edf3" text-anchor="start" visibility="hidden">0<set attributeName="visibility" to="visible" begin="0.35s" end="0.46s"/></text><text x="22" y="96" font-size="46" font-weight="800" fill="#e6edf3" text-anchor="start" visibility="hidden">25<set attributeName="visibility" to="visible" begin="0.46s" end="0.57s"/></text><text x="22" y="96" font-size="46" font-weight="800" fill="#e6edf3" text-anchor="start" visibility="hidden">50<set attributeName="visibility" to="visible" begin="0.57s" end="0.68s"/></text><text x="22" y="96" font-size="46" font-weight="800" fill="#e6edf3" text-anchor="start" visibility="hidden">75<set attributeName="visibility" to="visible" begin="0.68s" end="0.78s"/></text><text x="22" y="96" font-size="46" font-weight="800" fill="#e6edf3" text-anchor="start" visibility="hidden">100<set attributeName="visibility" to="visible" begin="0.78s" end="0.89s"/></text><text x="22" y="96" font-size="46" font-weight="800" fill="#e6edf3" text-anchor="start" visibility="hidden">125<set attributeName="visibility" to="visible" begin="0.89s" end="1.00s"/></text><text x="22" y="96" font-size="46" font-weight="800" fill="#e6edf3" text-anchor="start" visibility="hidden">150<set attributeName="visibility" to="visible" begin="1.00s" end="1.11s"/></text><text x="22" y="96" font-size="46" font-weight="800" fill="#e6edf3" text-anchor="start" visibility="hidden">175<set attributeName="visibility" to="visible" begin="1.11s" end="1.22s"/></text><text x="22" y="96" font-size="46" font-weight="800" fill="#e6edf3" text-anchor="start" visibility="hidden">200<set attributeName="visibility" to="visible" begin="1.22s" end="1.33s"/></text><text x="22" y="96" font-size="46" font-weight="800" fill="#e6edf3" text-anchor="start" visibility="hidden">225<set attributeName="visibility" to="visible" begin="1.33s" end="1.43s"/></text><text x="22" y="96" font-size="46" font-weight="800" fill="#e6edf3" text-anchor="start" visibility="hidden">250<set attributeName="visibility" to="visible" begin="1.43s" end="1.54s"/></text><text x="22" y="96" font-size="46" font-weight="800" fill="#e6edf3" text-anchor="start" visibility="visible">250+<set attributeName="visibility" to="hidden" begin="0s" end="1.54s"/></text>
+      <text x="22" y="128" font-size="14" fill="#8b949e">in the last year</text>
+    </g>
+    <g transform="translate(0.0 200.0) scale(1.25)">
+      <rect x="0.75" y="0.75" width="233.5" height="148.5" rx="14" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+      <rect x="0" y="0" width="235" height="150" rx="14" fill="#3fb950" opacity="0.06"/>
+      <clipPath id="tcmetricsm2"><rect width="235" height="150" rx="14"/></clipPath>
+      <g clip-path="url(#tcmetricsm2)">
+        <rect x="0" y="0" width="235" height="4" fill="#3fb950"/>
+        <rect x="-80" y="0" width="60" height="150" fill="#ffffff" opacity="0.06" transform="skewX(-20)">
+          <animate attributeName="x" values="-120;315;315" keyTimes="0;0.35;1" dur="4s" begin="1.10s" repeatCount="indefinite"/>
+        </rect>
+      </g>
+      <circle cx="26" cy="34" r="5" fill="#3fb950">
+        <animate attributeName="opacity" values="1;0.35;1" dur="2s" begin="0.8s" repeatCount="indefinite"/>
+      </circle>
+      <text x="40" y="39" font-size="12" font-weight="700" letter-spacing="2" fill="#3fb950">PULL REQUESTS</text>
+      <text x="22" y="96" font-size="46" font-weight="800" fill="#e6edf3" text-anchor="start" visibility="hidden">0<set attributeName="visibility" to="visible" begin="0.50s" end="0.61s"/></text><text x="22" y="96" font-size="46" font-weight="800" fill="#e6edf3" text-anchor="start" visibility="hidden">8<set attributeName="visibility" to="visible" begin="0.61s" end="0.72s"/></text><text x="22" y="96" font-size="46" font-weight="800" fill="#e6edf3" text-anchor="start" visibility="hidden">16<set attributeName="visibility" to="visible" begin="0.72s" end="0.82s"/></text><text x="22" y="96" font-size="46" font-weight="800" fill="#e6edf3" text-anchor="start" visibility="hidden">24<set attributeName="visibility" to="visible" begin="0.82s" end="0.93s"/></text><text x="22" y="96" font-size="46" font-weight="800" fill="#e6edf3" text-anchor="start" visibility="hidden">32<set attributeName="visibility" to="visible" begin="0.93s" end="1.04s"/></text><text x="22" y="96" font-size="46" font-weight="800" fill="#e6edf3" text-anchor="start" visibility="hidden">40<set attributeName="visibility" to="visible" begin="1.04s" end="1.15s"/></text><text x="22" y="96" font-size="46" font-weight="800" fill="#e6edf3" text-anchor="start" visibility="hidden">48<set attributeName="visibility" to="visible" begin="1.15s" end="1.26s"/></text><text x="22" y="96" font-size="46" font-weight="800" fill="#e6edf3" text-anchor="start" visibility="hidden">56<set attributeName="visibility" to="visible" begin="1.26s" end="1.37s"/></text><text x="22" y="96" font-size="46" font-weight="800" fill="#e6edf3" text-anchor="start" visibility="hidden">64<set attributeName="visibility" to="visible" begin="1.37s" end="1.48s"/></text><text x="22" y="96" font-size="46" font-weight="800" fill="#e6edf3" text-anchor="start" visibility="hidden">72<set attributeName="visibility" to="visible" begin="1.48s" end="1.58s"/></text><text x="22" y="96" font-size="46" font-weight="800" fill="#e6edf3" text-anchor="start" visibility="hidden">80<set attributeName="visibility" to="visible" begin="1.58s" end="1.69s"/></text><text x="22" y="96" font-size="46" font-weight="800" fill="#e6edf3" text-anchor="start" visibility="visible">80+<set attributeName="visibility" to="hidden" begin="0s" end="1.69s"/></text>
+      <text x="22" y="128" font-size="14" fill="#8b949e">across my projects</text>
+    </g>
+    <g transform="translate(306.25 200.0) scale(1.25)">
+      <rect x="0.75" y="0.75" width="233.5" height="148.5" rx="14" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+      <rect x="0" y="0" width="235" height="150" rx="14" fill="#f0883e" opacity="0.06"/>
+      <clipPath id="tcmetricsm3"><rect width="235" height="150" rx="14"/></clipPath>
+      <g clip-path="url(#tcmetricsm3)">
+        <rect x="0" y="0" width="235" height="4" fill="#f0883e"/>
+        <rect x="-80" y="0" width="60" height="150" fill="#ffffff" opacity="0.06" transform="skewX(-20)">
+          <animate attributeName="x" values="-120;315;315" keyTimes="0;0.35;1" dur="4s" begin="1.35s" repeatCount="indefinite"/>
+        </rect>
+      </g>
+      <circle cx="26" cy="34" r="5" fill="#f0883e">
+        <animate attributeName="opacity" values="1;0.35;1" dur="2s" begin="1.2s" repeatCount="indefinite"/>
+      </circle>
+      <text x="40" y="39" font-size="12" font-weight="700" letter-spacing="2" fill="#f0883e">OF MY CLASS</text>
+      <text x="22" y="96" font-size="46" font-weight="800" fill="#e6edf3" text-anchor="start" visibility="hidden">Top 1<set attributeName="visibility" to="visible" begin="0.65s" end="1.08s"/></text><text x="22" y="96" font-size="46" font-weight="800" fill="#e6edf3" text-anchor="start" visibility="hidden">Top 2<set attributeName="visibility" to="visible" begin="1.08s" end="1.52s"/></text><text x="22" y="96" font-size="46" font-weight="800" fill="#e6edf3" text-anchor="start" visibility="visible">Top 3<set attributeName="visibility" to="hidden" begin="0s" end="1.52s"/></text>
+      <text x="22" y="128" font-size="14" fill="#8b949e">every year at university</text>
+    </g>
+</svg>

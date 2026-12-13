@@ -1,5 +1,8 @@
 <p align="center">
-  <img src="assets/hero.svg" width="100%" alt="Mohamed Shosha — Software Engineer · Back-End · Teaching Assistant" />
+  <picture>
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Mohamad-shosha/Mohamad-shosha/main/assets/hero-m.svg" />
+    <img src="https://raw.githubusercontent.com/Mohamad-shosha/Mohamad-shosha/main/assets/hero.svg" width="100%" alt="Mohamed Shosha — Software Engineer · Back-End · Teaching Assistant" />
+  </picture>
 </p>
 
 <p align="center">
@@ -25,7 +28,10 @@ I am a **co-founder of [BARQ](https://barqstack.com)**, an on-demand delivery mo
 I graduated from **Al-Azhar University** in Computer Science & Engineering with **Excellent with Honors**, ranked among the top three students every year.
 
 <p align="center">
-  <img src="assets/metrics.svg" width="100%" alt="6 platforms · 250+ commits in the last year · 80+ pull requests · Top 3 of my class every year" />
+  <picture>
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Mohamad-shosha/Mohamad-shosha/main/assets/metrics-m.svg" />
+    <img src="https://raw.githubusercontent.com/Mohamad-shosha/Mohamad-shosha/main/assets/metrics.svg" width="100%" alt="6 platforms · 250+ commits in the last year · 80+ pull requests · Top 3 of my class every year" />
+  </picture>
 </p>
 
 <br/>
@@ -34,29 +40,31 @@ I graduated from **Al-Azhar University** in Computer Science & Engineering with 
 
 <table>
   <tr>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
       <h4>🏗️ System Architecture</h4>
       Modular monoliths, monorepos and service-based designs with clear domain boundaries that stay maintainable as the product grows.
     </td>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
       <h4>🔐 Security &amp; Access Control</h4>
       JWT with refresh-token rotation, per-route dynamic RBAC, full audit trails and protection around every destructive action.
     </td>
-    <td width="33%" valign="top">
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <h4>⚡ Real-Time Systems</h4>
       Live GPS fleet tracking, dispatch boards, instant order alerts and IoT telemetry, driven by event streams instead of polling.
     </td>
-  </tr>
-  <tr>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
       <h4>🗄️ Data Engineering</h4>
       Versioned migrations, double-entry ledgers and concurrency-safe bookings enforced by the database itself.
     </td>
-    <td width="33%" valign="top">
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <h4>🚀 Delivery &amp; DevOps</h4>
       Docker, Kubernetes, Nginx, GitHub Actions and AWS, with deployment scripts that keep releases calm and repeatable.
     </td>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
       <h4>🌍 Product Quality</h4>
       Arabic/English RTL interfaces, dark and light themes, thermal printing and barcode hardware: software ready for real customers.
     </td>
@@ -66,7 +74,10 @@ I graduated from **Al-Azhar University** in Computer Science & Engineering with 
 <br/>
 
 <p align="center">
-  <img src="assets/guide-barq.svg" width="100%" alt="This is BARQ, my flagship platform" />
+  <picture>
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Mohamad-shosha/Mohamad-shosha/main/assets/guide-barq-m.svg" />
+    <img src="https://raw.githubusercontent.com/Mohamad-shosha/Mohamad-shosha/main/assets/guide-barq.svg" width="100%" alt="This is BARQ, my flagship platform" />
+  </picture>
 </p>
 
 ## ⚡ Flagship — BARQ
@@ -90,39 +101,36 @@ I graduated from **Al-Azhar University** in Computer Science & Engineering with 
 > **My role — Co-Founder.** I am one of the founders of BARQ. I lead the **entire web side**: the Admin Dashboard, the Store Panels and the website. I designed and own the **database**, built the **APIs and real-time layer**, and **developed the mobile apps together with my team**.
 
 <p align="center">
-  <img src="assets/barq-flow.svg" width="100%" alt="BARQ live order flow: mobile app connected through the database and APIs to the admin dashboard, store panel and website" />
+  <picture>
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Mohamad-shosha/Mohamad-shosha/main/assets/barq-flow-m.svg" />
+    <img src="https://raw.githubusercontent.com/Mohamad-shosha/Mohamad-shosha/main/assets/barq-flow.svg" width="100%" alt="BARQ live order flow: mobile app connected through the database and APIs to the admin dashboard, store panel and website" />
+  </picture>
 </p>
 
 <table>
   <tr>
-    <th width="22%">Part of BARQ</th>
-    <th width="39%">What it does</th>
-    <th width="39%">What I built</th>
+    <th width="40%">Part of BARQ</th>
+    <th width="60%">What I built</th>
   </tr>
   <tr>
-    <td>🗄️ <b>Database</b></td>
-    <td>The single source of truth for the whole platform.</td>
-    <td>Designed and own the full data model: users, stores, products, orders, couriers, wallets, payouts, permissions and audit logs.</td>
+    <td valign="top">🗄️ <b>Database</b><br/><br/><i>The single source of truth for the whole platform.</i></td>
+    <td valign="top">Designed and own the full data model: users, stores, products, orders, couriers, wallets, payouts, permissions and audit logs.</td>
   </tr>
   <tr>
-    <td>📱 <b>Mobile Apps</b><br/><sub>Customer · Courier</sub><br/><sub><a href="https://apps.apple.com/eg/app/%D8%A8%D8%B1%D9%82/id6780050717?l=ar">App Store</a> · <a href="https://play.google.com/store/apps/details?id=com.barq.customer">Google Play</a></sub></td>
-    <td>Customers place and track orders; couriers accept trips and share live location.</td>
-    <td>Developed the customer and courier apps <b>with my team</b>, and built the APIs and real-time layer behind them: live order status, GPS tracking and instant updates.</td>
+    <td valign="top">📱 <b>Mobile Apps</b><br/><sub>Customer · Courier</sub><br/><sub><a href="https://apps.apple.com/eg/app/%D8%A8%D8%B1%D9%82/id6780050717?l=ar">App Store</a> · <a href="https://play.google.com/store/apps/details?id=com.barq.customer">Google Play</a></sub><br/><br/><i>Customers place and track orders; couriers accept trips and share live location.</i></td>
+    <td valign="top">Developed the customer and courier apps <b>with my team</b>, and built the APIs and real-time layer behind them: live order status, GPS tracking and instant updates.</td>
   </tr>
   <tr>
-    <td>🛡️ <b>Admin Dashboard</b><br/><sub>admin.barqstack.com</sub></td>
-    <td>The operations room for dispatchers and management.</td>
-    <td>Live dispatch board, live fleet map, <code>Ctrl + K</code> command search across 25+ modules, dynamic permissions and a full audit log.</td>
+    <td valign="top">🛡️ <b>Admin Dashboard</b><br/><sub>admin.barqstack.com</sub><br/><br/><i>The operations room for dispatchers and management.</i></td>
+    <td valign="top">Live dispatch board, live fleet map, <code>Ctrl + K</code> command search across 25+ modules, dynamic permissions and a full audit log.</td>
   </tr>
   <tr>
-    <td>🏪 <b>Store Panels</b><br/><sub>store.barqstack.com</sub></td>
-    <td>Where restaurants and shops run their business on BARQ.</td>
-    <td>Menu and catalog with variants and add-ons, instant new-order alerts, prep times, wallet, commissions and payouts.</td>
+    <td valign="top">🏪 <b>Store Panels</b><br/><sub>store.barqstack.com</sub><br/><br/><i>Where restaurants and shops run their business on BARQ.</i></td>
+    <td valign="top">Menu and catalog with variants and add-ons, instant new-order alerts, prep times, wallet, commissions and payouts.</td>
   </tr>
   <tr>
-    <td>🌐 <b>Website</b><br/><sub>barqstack.com</sub></td>
-    <td>The public face of BARQ.</td>
-    <td>Live price and ETA simulator, customer / driver / merchant views and app download gateway.</td>
+    <td valign="top">🌐 <b>Website</b><br/><sub>barqstack.com</sub><br/><br/><i>The public face of BARQ.</i></td>
+    <td valign="top">Live price and ETA simulator, customer / driver / merchant views and app download gateway.</td>
   </tr>
 </table>
 
@@ -140,7 +148,10 @@ I graduated from **Al-Azhar University** in Computer Science & Engineering with 
 <br/>
 
 <p align="center">
-  <img src="assets/guide-work.svg" width="100%" alt="Five platforms, built end to end" />
+  <picture>
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Mohamad-shosha/Mohamad-shosha/main/assets/guide-work-m.svg" />
+    <img src="https://raw.githubusercontent.com/Mohamad-shosha/Mohamad-shosha/main/assets/guide-work.svg" width="100%" alt="Five platforms, built end to end" />
+  </picture>
 </p>
 
 ## 🚀 Selected Work
@@ -236,7 +247,10 @@ I graduated from **Al-Azhar University** in Computer Science & Engineering with 
 ## 🛠️ Tech Stack
 
 <p align="center">
-  <img src="assets/stack.svg" width="100%" alt="Java, Spring, Hibernate, Maven, PHP, Laravel, Node.js, Express, Python, PostgreSQL, MySQL, SQLite, Firebase, Redis, Kafka, TypeScript, JavaScript, React, Angular, Vite, Tailwind, Electron, HTML, CSS, Docker, Kubernetes, AWS, Nginx, Linux, GitHub Actions, Git, IntelliJ, VS Code, Postman, Figma" />
+  <picture>
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Mohamad-shosha/Mohamad-shosha/main/assets/stack-m.svg" />
+    <img src="https://raw.githubusercontent.com/Mohamad-shosha/Mohamad-shosha/main/assets/stack.svg" width="100%" alt="Java, Spring, Hibernate, Maven, PHP, Laravel, Node.js, Express, Python, PostgreSQL, MySQL, SQLite, Firebase, Redis, Kafka, TypeScript, JavaScript, React, Angular, Vite, Tailwind, Electron, HTML, CSS, Docker, Kubernetes, AWS, Nginx, Linux, GitHub Actions, Git, IntelliJ, VS Code, Postman, Figma" />
+  </picture>
 </p>
 
 <br/>
@@ -262,15 +276,18 @@ I graduated from **Al-Azhar University** in Computer Science & Engineering with 
 <br/>
 
 <p align="center">
-  <img src="assets/guide-stats.svg" width="100%" alt="Proof of work, updated daily" />
+  <picture>
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Mohamad-shosha/Mohamad-shosha/main/assets/guide-stats-m.svg" />
+    <img src="https://raw.githubusercontent.com/Mohamad-shosha/Mohamad-shosha/main/assets/guide-stats.svg" width="100%" alt="Proof of work, updated daily" />
+  </picture>
 </p>
 
 ## 📊 GitHub Analytics
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=mohamad-shosha&show_icons=true&include_all_commits=true&count_private=true&rank_icon=github&theme=github_dark&hide_border=false" />
-    <img height="170" src="https://github-readme-stats.vercel.app/api?username=mohamad-shosha&show_icons=true&include_all_commits=true&count_private=true&rank_icon=github&theme=default" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=mohamad-shosha&show_icons=true&count_private=true&rank_icon=github&theme=github_dark&hide_border=false" />
+    <img height="170" src="https://github-readme-stats.vercel.app/api?username=mohamad-shosha&show_icons=true&count_private=true&rank_icon=github&theme=default" />
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=mohamad-shosha&layout=compact&langs_count=8&theme=github_dark" />
@@ -299,7 +316,10 @@ I graduated from **Al-Azhar University** in Computer Science & Engineering with 
 <br/>
 
 <p align="center">
-  <img src="assets/bye.svg" width="100%" alt="Thanks for stopping by — let's build something ambitious together" />
+  <picture>
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Mohamad-shosha/Mohamad-shosha/main/assets/bye-m.svg" />
+    <img src="https://raw.githubusercontent.com/Mohamad-shosha/Mohamad-shosha/main/assets/bye.svg" width="100%" alt="Thanks for stopping by — let's build something ambitious together" />
+  </picture>
 </p>
 
 <p align="center">
