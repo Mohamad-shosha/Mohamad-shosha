@@ -77,41 +77,45 @@ I graduated from **Al-Azhar University** in Computer Science & Engineering with 
 ## ⚡ Flagship — BARQ
 
 <p align="center">
-  <a href="https://barqstack.com"><img src="https://img.shields.io/badge/%E2%9A%A1%20BARQ-On--Demand%20Delivery%20%26%20Fleet%20Operations-8B151E?style=for-the-badge&labelColor=1a1a1a" height="34" /></a>
+  <a href="https://barqstack.com"><img src="https://img.shields.io/badge/%E2%9A%A1%20BARQ-On--Demand%20Delivery%20Mobile%20App-8B151E?style=for-the-badge&labelColor=1a1a1a" height="34" /></a>
   <br/>
   <a href="https://barqstack.com"><b>barqstack.com</b></a> &nbsp;·&nbsp; Private repository &nbsp;·&nbsp; Live in production
 </p>
 
-**BARQ** is a multi-vendor, on-demand delivery platform that runs operations end to end across **food, grocery, courier and parcel, ride-hailing and home services**. It is built as one monorepo of three production applications, each on its own domain, all connected in real time.
+**BARQ** is an on-demand delivery **mobile application**. Customers order food, groceries, parcels, rides and home services from the app, couriers deliver through their own driver app, and stores receive and prepare orders from their own panel, all synced live.
+
+> **My role:** I own everything behind the apps: the **database**, the **integration with the mobile applications**, the **Admin Dashboard** and the **Store Panels** that every merchant uses.
 
 <table>
   <tr>
-    <td width="33%" valign="top">
-      <h4>🛡️ Admin Panel</h4>
-      The operations room for dispatchers and management.<br/><br/>
-      ✔️ Live dispatch board with SLA alerts<br/>
-      ✔️ Live fleet map and driver tracking<br/>
-      ✔️ <code>Ctrl + K</code> command search across 25+ modules<br/>
-      ✔️ Dynamic per-route permissions<br/>
-      ✔️ Full audit log of every admin action
-    </td>
-    <td width="33%" valign="top">
-      <h4>🏪 Store Panel</h4>
-      The workspace for restaurants, shops and partners.<br/><br/>
-      ✔️ Menu and catalog with variants and add-ons<br/>
-      ✔️ Instant sound alerts for new orders<br/>
-      ✔️ Prep-time estimates and driver assignment<br/>
-      ✔️ Wallet, commissions and payouts<br/>
-      ✔️ Secure store-ownership rules
-    </td>
-    <td width="33%" valign="top">
-      <h4>🌐 Public Platform</h4>
-      The customer-facing website.<br/><br/>
-      ✔️ Live delivery price and ETA simulator<br/>
-      ✔️ Customer, driver and merchant views<br/>
-      ✔️ Live fleet activity stream<br/>
-      ✔️ Fast, fully responsive design
-    </td>
+    <th width="22%">Part of BARQ</th>
+    <th width="39%">What it does</th>
+    <th width="39%">What I built</th>
+  </tr>
+  <tr>
+    <td>🗄️ <b>Database</b></td>
+    <td>The single source of truth for the whole platform.</td>
+    <td>Designed and maintain the full data model: users, stores, products, orders, couriers, wallets, payouts, permissions and audit logs.</td>
+  </tr>
+  <tr>
+    <td>📱 <b>Mobile Apps</b><br/><sub>Customer · Courier</sub></td>
+    <td>Customers place and track orders; couriers accept trips and share live location.</td>
+    <td>Connected both apps to the platform: APIs, live order status, real-time GPS tracking and push-driven updates.</td>
+  </tr>
+  <tr>
+    <td>🛡️ <b>Admin Dashboard</b><br/><sub>admin.barqstack.com</sub></td>
+    <td>The operations room for dispatchers and management.</td>
+    <td>Live dispatch board, live fleet map, <code>Ctrl + K</code> command search across 25+ modules, dynamic permissions and a full audit log.</td>
+  </tr>
+  <tr>
+    <td>🏪 <b>Store Panels</b><br/><sub>store.barqstack.com</sub></td>
+    <td>Where restaurants and shops run their business on BARQ.</td>
+    <td>Menu and catalog with variants and add-ons, instant new-order alerts, prep times, wallet, commissions and payouts.</td>
+  </tr>
+  <tr>
+    <td>🌐 <b>Website</b><br/><sub>barqstack.com</sub></td>
+    <td>The public face of BARQ.</td>
+    <td>Live price and ETA simulator, customer / driver / merchant views and app download gateway.</td>
   </tr>
 </table>
 
