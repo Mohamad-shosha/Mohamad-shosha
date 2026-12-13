@@ -79,6 +79,12 @@ I graduated from **Al-Azhar University** in Computer Science & Engineering with 
   <a href="https://barqstack.com"><b>barqstack.com</b></a> &nbsp;·&nbsp; Private repository &nbsp;·&nbsp; Live in production
 </p>
 
+<p align="center">
+  <a href="https://apps.apple.com/eg/app/%D8%A8%D8%B1%D9%82/id6780050717?l=ar"><img src="https://img.shields.io/badge/Download%20on%20the-App%20Store-0D96F6?style=for-the-badge&logo=apple&logoColor=white&labelColor=000000" height="36" alt="Download BARQ on the App Store" /></a>
+  &nbsp;
+  <a href="https://play.google.com/store/apps/details?id=com.barq.customer"><img src="https://img.shields.io/badge/Get%20it%20on-Google%20Play-34A853?style=for-the-badge&logo=googleplay&logoColor=white&labelColor=000000" height="36" alt="Get BARQ on Google Play" /></a>
+</p>
+
 **BARQ** is an on-demand delivery **mobile application**. Customers order food, groceries, parcels, rides and home services from the app, couriers deliver through their own driver app, and stores receive and prepare orders from their own panel, all synced live.
 
 > **My role — Co-Founder.** I am one of the founders of BARQ. I lead the **entire web side**: the Admin Dashboard, the Store Panels and the website. I designed and own the **database**, built the **APIs and real-time layer**, and **developed the mobile apps together with my team**.
@@ -99,7 +105,7 @@ I graduated from **Al-Azhar University** in Computer Science & Engineering with 
     <td>Designed and own the full data model: users, stores, products, orders, couriers, wallets, payouts, permissions and audit logs.</td>
   </tr>
   <tr>
-    <td>📱 <b>Mobile Apps</b><br/><sub>Customer · Courier</sub></td>
+    <td>📱 <b>Mobile Apps</b><br/><sub>Customer · Courier</sub><br/><sub><a href="https://apps.apple.com/eg/app/%D8%A8%D8%B1%D9%82/id6780050717?l=ar">App Store</a> · <a href="https://play.google.com/store/apps/details?id=com.barq.customer">Google Play</a></sub></td>
     <td>Customers place and track orders; couriers accept trips and share live location.</td>
     <td>Developed the customer and courier apps <b>with my team</b>, and built the APIs and real-time layer behind them: live order status, GPS tracking and instant updates.</td>
   </tr>
