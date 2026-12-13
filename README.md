@@ -20,7 +20,7 @@
 
 I'm a **Software Engineer** based in **Cairo**, focused on the **back end**. I build complete platforms, not just endpoints: I take a product from an empty repository to a live system, covering the domain model, database design, security, APIs, admin tools, CI and production deployment.
 
-Today my work spans **real-time logistics**, **enterprise cybersecurity**, **university SaaS** and **commercial desktop software** used by real businesses. Alongside engineering, I work as a **Teaching Assistant**, helping students build strong foundations in algorithms and software design.
+I am a **co-founder of [BARQ](https://barqstack.com)**, an on-demand delivery mobile app, where I lead the web platform and the database. Beyond BARQ, my work spans **real-time logistics**, **enterprise cybersecurity**, **university SaaS** and **commercial desktop software** used by real businesses. Alongside engineering, I work as a **Teaching Assistant**, helping students build strong foundations in algorithms and software design.
 
 I graduated from **Al-Azhar University** in Computer Science & Engineering with **Excellent with Honors**, ranked among the top three students every year.
 
@@ -74,12 +74,14 @@ I graduated from **Al-Azhar University** in Computer Science & Engineering with 
 <p align="center">
   <a href="https://barqstack.com"><img src="https://img.shields.io/badge/%E2%9A%A1%20BARQ-On--Demand%20Delivery%20Mobile%20App-8B151E?style=for-the-badge&labelColor=1a1a1a" height="34" /></a>
   <br/>
+  <img src="https://img.shields.io/badge/Role-Co--Founder-f85149?style=for-the-badge&labelColor=1a1a1a" />
+  <br/>
   <a href="https://barqstack.com"><b>barqstack.com</b></a> &nbsp;·&nbsp; Private repository &nbsp;·&nbsp; Live in production
 </p>
 
 **BARQ** is an on-demand delivery **mobile application**. Customers order food, groceries, parcels, rides and home services from the app, couriers deliver through their own driver app, and stores receive and prepare orders from their own panel, all synced live.
 
-> **My role:** I led the **entire web side** of BARQ (the Admin Dashboard, the Store Panels and the website), designed and own the **database**, built the **APIs and real-time layer**, and **developed the mobile apps together with my team**.
+> **My role — Co-Founder.** I am one of the founders of BARQ. I lead the **entire web side**: the Admin Dashboard, the Store Panels and the website. I designed and own the **database**, built the **APIs and real-time layer**, and **developed the mobile apps together with my team**.
 
 <p align="center">
   <img src="assets/barq-flow.svg" width="100%" alt="BARQ live order flow: mobile app connected through the database and APIs to the admin dashboard, store panel and website" />
@@ -285,10 +287,7 @@ I graduated from **Al-Azhar University** in Computer Science & Engineering with 
 </p>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Mohamad-shosha/Mohamad-shosha/output/github-snake-dark.svg" />
-    <img width="100%" src="https://raw.githubusercontent.com/Mohamad-shosha/Mohamad-shosha/output/github-snake.svg" alt="contribution snake" />
-  </picture>
+  <img width="100%" src="https://raw.githubusercontent.com/Mohamad-shosha/Mohamad-shosha/output/github-snake.svg" alt="contribution snake" />
 </p>
 
 <br/>
